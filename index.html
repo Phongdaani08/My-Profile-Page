@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>หน้าประวัติ - Full Stack Web Dev</title>
+
+  <!-- เรียกใช้ Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root{--maxw:900px;--accent:#2b6cb0}
+    body{font-family:"Noto Sans",Roboto,Arial,sans-serif;line-height:1.6;color:#222;background:#f7fafc;margin:0;padding:24px}
+    .container{max-width:var(--maxw);margin:0 auto;background:#fff;padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:12px;object-fit:cover;border:3px solid #e2e8f0}
+    h1{margin:0;font-size:1.6rem;color:var(--accent)}
+    .meta{color:#475569}
+    .grid{display:grid;grid-template-columns:1fr 2fr;gap:20px;margin-top:18px}
+    section{background:#fbfdff;padding:16px;border-radius:10px}
+    h2{margin-top:0;color:#153e75}
+    p{margin:10px 0}
+    .links a{color:var(--accent);text-decoration:none}
+    .images{display:flex;gap:8px;flex-wrap:wrap}
+    .images img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+    footer{font-size:0.9rem;color:#667085;margin-top:18px}
+    .download-btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;margin-top:10px;box-shadow:0 4px 10px rgba(43,108,176,0.15)}
+    .download-btn:active{transform:translateY(1px)}
+    .contact-icons a{margin:10px;font-size:30px;text-decoration:none}
+    .contact-icons a:hover{opacity:0.8}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img class="avatar" src="img/ppppp.jpg" alt="รูปโปรไฟล์">
+      <div>
+        <h1>Phongdanai Somphan</h1>
+        <div class="meta">ชื่อเล่น: ภูมิ • สาขา: วิศวกรรมคอมพิวเตอร์เเละปัญญาประดิษฐ์ • กลุ่มเรียน: Section 02</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div>
+        <section>
+          <h2>เหตุผลที่อยากเรียน Full Stack Web Development</h2>
+          <p>
+            ผมสนใจการพัฒนาเว็บ เพราะอยากเข้าใจการทำงาน (Front-end) และ (Back-end) เพื่อสร้างเว็บที่ใช้งานได้จริงและแก้ปัญหาให้ผู้ใช้ได้อย่างครบถ้วน
+          </p>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>ความคาดหวังต่อวิชานี้</h2>
+          <p>
+            คาดหวังว่าจะได้เรียนรู้เทคโนโลยีสำคัญ เช่น HTML/CSS/JavaScript และการตั้งค่า deployment เพื่อให้สามารถพัฒนาโปรเจกต์จริงและ deploy ขึ้นเว็บไซต์ได้
+          </p>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>จุดอ่อน และแนวทางการพัฒนา</h2>
+          <p>
+            จุดอ่อน: ควรพัฒนาทักษะการเขียนโค้ดให้เป็นระเบียบ การออกแบบฐานข้อมูล และความเข้าใจเรื่อง asynchronous programming
+          </p>
+          <p>
+            แนวทางการพัฒนา: ฝึกทำโปรเจกต์เล็ก ๆ ลงมือเขียน, อ่านหนังสือ/บทความ, เข้าร่วมคอร์สออนไลน์ 
+          </p>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <h2>ลิงก์ไปยังเว็บไซต์ที่ชื่นชอบ / ได้รับแรงบันดาลใจ</h2>
+          <div class="links">
+            <p>ตัวอย่างเว็บไซต์ที่ชอบ:</p>
+            <ul>
+              <li><a href="https://th.wix.com/website/templates" target="_blank" rel="noopener">MDN Web Docs</a> — เอกสารอ้างอิงการพัฒนาเว็บ</li>
+              <li><a href="https://github.com/Phongdaani08" target="_blank" rel="noopener">GitHub</a> — แหล่งรวมโปรเจกต์ของผม</li>
+            </ul>
+          </div>
+        </section>
+
+        <section style="margin-top:12px">
+          <h2>งานอดิเรกของฉัน</h2>
+          <div class="images">
+            <img src="img/542810140_17887030680349405_5070926142620933177_n.jpg" alt="ภาพตัวอย่าง 1">
+            <img src="img/542810140_17887030680349405_5070926142620933177_n.jpg" alt="ภาพตัวอย่าง 2">
+            <img src="img/543853344_17887030620349405_4596034065770400310_n.jpg" alt="ภาพตัวอย่าง 3">
+          </div>
+
+          <section style="margin-top:12px">
+            <h2>สรุปเนื้อหาของฉัน (PDF)</h2>
+            <p>นี่คือไฟล์สรุปการเรียนของผม สามารถกดปุ่มเพื่อดาวน์โหลดแต่ละไฟล์:</p>
+
+            <a class="download-btn" href="img/_JAVA_.pdf" download="summary-chapter1.pdf">ดาวน์โหลดสรุป JAVA</a><br><br>
+            <a class="download-btn" href="img/be6b1d9f-3569-4f92-a4ef-c5d36af0d050_SQLite.pdf" download="summary-chapter2.pdf">ดาวน์โหลดสรุป SQL</a><br><br>
+            <a class="download-btn" href="img/Class_Data_Structure_and_Algorithms.pdf" download="summary-chapter3.pdf">ดาวน์โหลดสรุป DATA Structure</a>
+          </section>
+
+          <section style="margin-top:20px; text-align:center;">
+            <h2>ช่องทางการติดต่อ</h2>
+            <div class="contact-icons">
+              <a href="https://www.facebook.com/poom.sompan" target="_blank" style="color:#1877F2;">
+                <i class="fab fa-facebook"></i>
+              </a>
+              <a href="https://www.instagram.com/poomsonpan_/" target="_blank" style="color:#E4405F;">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://github.com/Phongdaani08" target="_blank" style="color:#333;">
+                <i class="fab fa-github"></i>
+              </a>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      6752301255
+    </footer>
+  </div>
+</body>
+</html>
